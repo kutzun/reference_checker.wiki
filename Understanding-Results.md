@@ -1,5 +1,3 @@
-# Understanding Results
-
 Reference Checker produces output in three places:
 
 - Summary cards and tables, shown in the **Results** and **Internal Check** tabs.
