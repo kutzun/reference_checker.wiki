@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page lists common problems and how to resolve them. Find the symptom that matches what you are seeing.
 
 ---
