@@ -134,6 +134,6 @@ Each manuscript produces its own `report.json` and `report.csv` inside its outpu
 
 ## Related pages
 
-- [[User Guide – GUI]] — the full-featured interface
+- [[User Guide GUI]] — the full-featured interface
 - [[Understanding Results]] — how to read `report.json` and `report.csv`
 - [[Troubleshooting]] — if the CLI fails
