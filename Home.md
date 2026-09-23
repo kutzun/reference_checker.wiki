@@ -64,12 +64,6 @@ For a step-by-step walkthrough, see **[[Quick Start]]**.
 
 ---
 
-## Screenshot
-
-*Add a screenshot of the main window here once available.*
-
----
-
 ## Project philosophy
 
 > **Verify every reference. Explain every decision.**
