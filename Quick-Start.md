@@ -1,5 +1,3 @@
-# Quick Start
-
 This page walks you through a complete session: uploading a manuscript, verifying its references, and running the internal consistency check. Expect about 5 minutes for a typical manuscript.
 
 ---
