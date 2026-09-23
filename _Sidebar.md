@@ -8,8 +8,8 @@
 - [[Quick Start]]
 
 **Using the App**
-- [[User Guide – GUI]]
-- [[User Guide – CLI]]
+- [[User Guide GUI]]
+- [[User Guide CLI]]
 - [[Internal Check Explained]]
 - [[Language Profiles]]
 - [[Understanding Results]]
