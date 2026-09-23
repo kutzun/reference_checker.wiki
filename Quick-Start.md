@@ -1,3 +1,22 @@
+# Quick Start
+
+This page walks you through a complete session: uploading a manuscript, verifying its references, and running the internal consistency check. Expect about 5 minutes for a typical manuscript.
+
+---
+
+## Before you begin
+
+- Make sure you have installed the app. See **[[Installation]]** if you have not.
+- Have a `.docx` manuscript ready. It must contain a clearly labelled reference section (for example, "References" or "Kaynakça").
+- Make sure you have an internet connection. Verification against Crossref and OpenLibrary requires it.
+
+---
+
+## Step 1 — Open the app
+
+Launch **Reference Checker** from the Start Menu or the desktop icon.
+
+You will see a window with six tabs:
 
 ---
 
