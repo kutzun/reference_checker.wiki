@@ -86,4 +86,4 @@ MIT Licence. Free to use, modify, and distribute.
 
 ## Author
 
-Kutay Uzun — kutayuzun@trakya.edu.trWelcome to the reference_checker wiki!
+Kutay Uzun — kutayuzun@trakya.edu.tr
