@@ -1,5 +1,3 @@
-# Internal Check Explained
-
 The **Internal Check** verifies that a manuscript is internally consistent: every in-text citation should have a corresponding entry in the reference list, and every entry in the reference list should be cited at least once in the text.
 
 Unlike external verification, the Internal Check does not contact any service. It runs fully offline and only compares the manuscript against itself.
