@@ -123,7 +123,7 @@ Download Report
 
 ## Related pages
 
-- **[[User Guide – GUI]]** — every tab in detail
+- **[[User Guide GUI]]** — every tab in detail
 - **[[Internal Check Explained]]** — how the internal check works
 - **[[Language Profiles]]** — when to use each profile
 - **[[Understanding Results]]** — how to read the outputs
