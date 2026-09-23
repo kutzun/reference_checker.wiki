@@ -52,8 +52,8 @@ For a step-by-step walkthrough, see **[[Quick Start]]**.
 
 - **[[Installation]]** — how to download and install
 - **[[Quick Start]]** — a 5-minute walkthrough
-- **[[User Guide – GUI]]** — every tab explained
-- **[[User Guide – CLI]]** — running from the command line
+- **[[User Guide GUI]]** — every tab explained
+- **[[User Guide CLI]]** — running from the command line
 - **[[Internal Check Explained]]** — what the internal check does
 - **[[Language Profiles]]** — English, Turkish, Generic
 - **[[Understanding Results]]** — how to read the reports
