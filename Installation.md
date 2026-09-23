@@ -84,5 +84,5 @@ If the installer fails, or the app does not start after installation, see **[[Tr
 ## Related pages
 
 - **[[Quick Start]]** — what to do after installing
-- **[[User Guide – GUI]]** — how to use each tab
+- **[[User Guide GUI]]** — how to use each tab
 - **[[Troubleshooting]]** — common problems
