@@ -17,7 +17,7 @@ Reference Checker is built on open-source software, including NiceGUI, python-do
 
 ## Development assistance
 
-Parts of the codebase, documentation, and test suite were developed in collaboration with **DeepSeek**, an AI assistant by [DeepSeek](https://www.deepseek.com/). All design decisions, testing, and final choices about what to ship were made by the author.
+Parts of the codebase, documentation, and test suite were developed in collaboration with [DeepSeek](https://www.deepseek.com/). All design decisions, testing, and final choices about what to ship were made by the author.
 
 ---
 
