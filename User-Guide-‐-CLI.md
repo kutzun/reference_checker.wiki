@@ -1,5 +1,3 @@
-# User Guide – CLI
-
 Reference Checker includes a command-line interface for scripted or batch use. The CLI currently performs **external verification only** (Crossref and OpenLibrary). The Internal Check is available only in the GUI.
 
 ---
