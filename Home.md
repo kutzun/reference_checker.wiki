@@ -1,5 +1,3 @@
-**# Reference Checker**
-
 **Reference Checker** is a desktop application for verifying the accuracy and authenticity of bibliographic references in Microsoft Word (`.docx`) manuscripts.
 
 It is designed for journal editors, editorial assistants, universities, and researchers who need to verify references quickly, consistently, and transparently.
@@ -34,7 +32,7 @@ It is designed for journal editors, editorial assistants, universities, and rese
 ## Requirements
 
 - **Operating system:** Windows 10 or later
-- **Disk space:** approximately 300 MB after installation
+- **Disk space:** approximately 1.93 GB after installation
 - **Internet connection:** required for external verification (Crossref / OpenLibrary). The Internal Check runs fully offline.
 
 ---
