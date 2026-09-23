@@ -61,6 +61,7 @@ For a step-by-step walkthrough, see **[[Quick Start]]**.
 - **[[FAQ]]** — frequently asked questions
 - **[[Contributing]]** — how to report bugs or suggest features
 - **[[Changelog]]** — version history
+- **[[Acknowledgements]]** — Acknowledgements
 
 ---
 
