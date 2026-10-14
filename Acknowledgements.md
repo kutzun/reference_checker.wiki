@@ -1,9 +1,12 @@
 ## Data providers
 
-External verification relies on two free scholarly databases:
+External verification relies on five free scholarly databases:
 
 - **[Crossref](https://www.crossref.org/)** — metadata for journal articles, conference papers, and books with DOIs.
 - **[OpenLibrary](https://openlibrary.org/)** — metadata for books and editions, maintained by the Internet Archive.
+- **[TR DİZİN](https://trdizin.gov.tr/)** — national academic index of Türkiye, developed by ULAKBİM.
+- **[Google Books](https://openlibrary.org/)** — Google index of full text books.
+- **[doi Foundation](https://www.doi.org/)** — governing body of the Digital Object Identifier system.
 
 Neither is affiliated with this project.
 
