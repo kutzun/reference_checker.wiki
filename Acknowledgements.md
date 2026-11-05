@@ -1,6 +1,6 @@
 ## Data providers
 
-External verification relies on five free scholarly databases:
+External verification relies on six free scholarly databases:
 
 - **[Crossref](https://www.crossref.org/)** — metadata for journal articles, conference papers, and books with DOIs.
 - **[OpenLibrary](https://openlibrary.org/)** — metadata for books and editions, maintained by the Internet Archive.
